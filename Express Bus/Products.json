@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "name": "Standard Bus Ticket",
+      "price": 150,
+      "description": "Affordable city travel"
+    },
+    {
+      "name": "Luxury Bus Ticket",
+      "price": 350,
+      "description": "Comfort with Wi-Fi"
+    },
+    {
+      "name": "VIP Seat",
+      "price": 500,
+      "description": "Extra legroom and privacy"
+    },
+    {
+      "name": "Student Ticket",
+      "price": 100,
+      "description": "Discounted ticket for students"
+    },
+    {
+      "name": "Night Travel Ticket",
+      "price": 200,
+      "description": "Travel overnight comfortably"
+    }
+  ]
+}

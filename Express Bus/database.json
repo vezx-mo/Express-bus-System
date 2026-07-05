@@ -1,0 +1,72 @@
+{
+  "reservations": [
+    {
+      "name": "Mohamed",
+      "ssn": "42310067",
+      "date": "2026-04-29",
+      "passengers": 1,
+      "busType": "standard",
+      "price": 150,
+      "id": "NlDbkK8LOWQ"
+    },
+    {
+      "name": "Mohamed",
+      "ssn": "42310061",
+      "date": "2026-04-30",
+      "passengers": 4,
+      "busType": "luxury",
+      "price": 1400,
+      "id": "B-Byw9UJnA0"
+    },
+    {
+      "name": "Ahmed",
+      "ssn": "123456789",
+      "date": "2026-05-05",
+      "passengers": 2,
+      "busType": "luxury",
+      "price": 700,
+      "id": "EDxF-4AQf3Q"
+    }
+  ],
+  "products": [
+    {
+      "name": "Standard Bus Ticket",
+      "price": 150,
+      "description": "Affordable city travel",
+      "id": "bLMhxm1Bo1Q"
+    },
+    {
+      "name": "Luxury Bus Ticket",
+      "price": 350,
+      "description": "Comfort with Wi-Fi",
+      "id": "aKVdEABHaLk"
+    },
+    {
+      "name": "VIP Seat",
+      "price": 500,
+      "description": "Extra legroom and privacy",
+      "id": "Clz8Wt-H5Mc"
+    },
+    {
+      "name": "Student Ticket",
+      "price": 100,
+      "description": "Discounted ticket for students",
+      "id": "o4Cp72bi8nY"
+    },
+    {
+      "name": "Night Travel Ticket",
+      "price": 200,
+      "description": "Travel overnight comfortably",
+      "id": "72zq27eAy7Y"
+    }
+  ],
+  "users": [
+    {
+      "name": "m7md",
+      "email": "moda.fox2005@gmail.com",
+      "password": "42310067",
+      "id": "LBmXlcJokbk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
